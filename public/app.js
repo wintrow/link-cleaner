@@ -3,6 +3,7 @@ const TRACKING_PARAMS = new Set([
   'fbclid', 'gclid', 'msclkid', 'mc_cid', 'mc_eid', 'ref', 'source',
   'xmt', 'slof', 'igsh', 'igshid', 'si', 'feature', 'share_id',
   'spm', 'from', 'via', 'mibextid', 's', 't', 'twclid',
+  'rec', 'from_id', 'from_index', 'from_source', 'click_id', 'cid',
 ]);
 
 const MAX_CHARS = 350;
