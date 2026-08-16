@@ -10,6 +10,7 @@ const MAX_CHARS = 350;
 
 const input = document.getElementById('input');
 const runBtn = document.getElementById('run');
+const clearBtn = document.getElementById('clear');
 const status = document.getElementById('status');
 const output = document.getElementById('output');
 const result = document.getElementById('result');
@@ -104,6 +105,17 @@ async function process() {
 }
 
 runBtn.addEventListener('click', process);
+
+clearBtn.addEventListener('click', () => {
+  input.value = '';
+  status.hidden = true;
+  status.textContent = '';
+  output.hidden = true;
+  result.textContent = '';
+  count.textContent = '';
+  copyBtn.textContent = '複製';
+  input.focus();
+});
 
 input.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) process();
