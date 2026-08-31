@@ -100,7 +100,7 @@ async function process() {
     result.textContent = fallback;
     count.textContent = `${fallback.length} / ${MAX_CHARS}`;
     output.hidden = false;
-    showStatus(err.message || '無法取得貼文文字，僅輸出淨化網址', true);
+    showStatus(`${err.message}（已輸出淨化網址）`, true);
   }
 }
 
